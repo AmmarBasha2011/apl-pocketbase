@@ -3,7 +3,7 @@
  "package": "pocketbase",
  "version": "1.0.0",
  "title": "مكتبة pocketbase للغة APL",
- "description": "مكتبة pocketbase للغة APL. كلمات عربية للغة APL تلف حزمة pocketbase.",
+ "description": "التعامل مع خوادم PocketBase بأسماء عربية: العملاء والمصادقة والنماذج.",
  "entry": "pocketbase_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
